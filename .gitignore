@@ -1,0 +1,66 @@
+# ======================
+# Maven
+# ======================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+mvnw
+mvnw.cmd
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# IntelliJ IDEA
+# ======================
+.idea/
+*.iml
+*.iws
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Java Compiled Files
+# ======================
+*.class
+
+# ======================
+# Application Config (VERY IMPORTANT)
+# ======================
+application.properties
+application.yml
+.env
+
+# ======================
+# Sensitive Files
+# ======================
+*.pem
+*.key
+
+# ======================
+# Temporary Files
+# ======================
+*.tmp
+*.swp
+
+# ======================
+# Uploads (if local storage used)
+# ======================
+uploads/
+
+# ======================
+# Node (if frontend added later)
+# ======================
+node_modules/
